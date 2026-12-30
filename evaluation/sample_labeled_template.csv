@@ -1,0 +1,18 @@
+message,expected_event_type,expected_activity,expected_material,expected_worker_count
+brickwork ho gya,WORK_COMPLETED,brickwork,,
+Ground floor brickwork complete ho gaya.,WORK_COMPLETED,ground floor brickwork,,
+plastering shuru ho gaya,WORK_STARTED,plastering,,
+22 labour aaye,LABOR_UPDATE,,,22
+cement kal ayega,MATERIAL_EXPECTED,,cement,
+cement abhi tak nhi aaya,MATERIAL_DELAYED,,cement,
+50 bags cement chahiye,MATERIAL_REQUEST,,cement,
+baarish ki wajah se kaam ruk gaya,WORK_DELAYED,,,
+crack in the first floor wall,SITE_ISSUE,,,
+plastering will start tomorrow,WORK_PLANNED,plastering,,
+good morning sir,NONE,,,
+ok sir,NONE,,,
+cement aaya nahi,MATERIAL_DELAYED,,cement,
+brickwork kal start hoga,WORK_PLANNED,brickwork,,
+brickwrk ho gya,WORK_COMPLETED,brickwork,,
+ईंट का काम पूरा हो गया,WORK_COMPLETED,,,
+slab complete nahi hua,NONE,,,
